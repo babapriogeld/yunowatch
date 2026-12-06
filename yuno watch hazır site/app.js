@@ -261,7 +261,7 @@ async function checkInstall(slot) {
   if (!slot?.isConnected || installController !== controller) return;
   slot.innerHTML = available
     ? `<a class="btn primary" href="${INSTALLER}" download>${icon('download')} Download for Windows</a>`
-    : `<div class="availability">${icon('info')}<span>No Windows installer was found on this site.</span></div>`;
+    : `<a class="btn primary" href="${GOFILE_FALLBACK}" target="_blank" rel="noopener noreferrer">${icon('download')} Download from Gofile</a>`;
 }
 
 function openLaunch(action, value) {
