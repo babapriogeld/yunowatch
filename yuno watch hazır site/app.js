@@ -1,6 +1,6 @@
 import { genreKeys, genres, getTitle, kinds, matchesQuery, orders, titles } from './catalog.js';
 import { cleanName, getState, mergeBackup, onExternalChange, updateState } from './store.js';
-import { desktopLinks, findInstaller, INSTALLER, roomCode } from './download.js';
+import { desktopLinks, findInstaller, INSTALLER, GOFILE_FALLBACK, roomCode } from './download.js';
 import { artwork, brand, emptyState, escape, icon } from './ui.js';
 import {
   catalogView, desktopView, features, genresView, grid, heroArt, heroCopy, homeView,
