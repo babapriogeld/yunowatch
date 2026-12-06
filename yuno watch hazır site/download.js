@@ -1,5 +1,6 @@
 export const INSTALLER = '/download.php';
 export const INSTALLER_PROBE = '/uploads/YunoWatch%20Installer.exe';
+export const GOFILE_FALLBACK = 'https://gofile.io/d/6jiSyX6F';
 
 export function roomCode(value) {
   const code = value.trim();
